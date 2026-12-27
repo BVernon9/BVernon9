@@ -1,4 +1,4 @@
-Studied BSc Physics and MSc Computer Science at the University of Liverpool. Now at Informed.
+Studied BSc Physics and MSc Computer Science at the University of Liverpool. Now working at Informed.
 
 **Some projects**
 
